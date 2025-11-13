@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Grapheon Logo](https://raw.githubusercontent.com/grapheon/.github/main/profile/assets/grapheon-banner.png)
+![Grapheon Logo](https://raw.githubusercontent.com/grapheon/.github/main/profile/assets/grapheon-banner.gif)
 
 ### **Enter the Age of Visual Learning**
 
